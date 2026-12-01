@@ -8,4 +8,6 @@ One line pitching a completely useless everyday invention to a sharp-tongued inv
 
 Run `node main.ts` and it writes the one-line entry to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
+The pitch: a mirror that shows you five minutes ago — fix the hair you already fixed.
+
 Deadline: 2026-12-01 17:10 CST.
