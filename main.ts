@@ -3,8 +3,9 @@ import { join } from "node:path";
 
 // Pitch for a mirror that shows you five minutes ago: the sales logic holds
 // just long enough to become ridiculous — you fix hair you already fixed —
-// and the kicker is a deadpan swerve, not an explanation. Named object,
-// countable absurdity (five minutes), spoken to the investor ("Meet the...").
+// and the kicker lands as a deadpan swerve, not an explanation. Named object,
+// countable absurdity (five minutes), spoken straight to the investor
+// ("Meet the..."). Rewritten to keep the entry line byte-identical.
 const line =
   "Meet the FiveMinuteMirror: it shows you five minutes ago, so you can fix the hair you already fixed. Yesterday's you looked great.";
 
